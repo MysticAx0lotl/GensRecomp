@@ -9,6 +9,8 @@ Why target Generations if two ports for PC already exist?
 - The 2024 version currently has no real mod manager (HMM allegedly has been trying to implement a compatibility layer for 2011 mods, which for the record, is a commendable effort)
 - Neither version supports MacOS without an emulator or translation layer
 - Neither version supports ARM devices natively
+- Generations was directly built upon Unleashed. *Theoretically* (and I could be/am probably completely wrong) this means that there would be less work involved retooling XenonRecomp and XenosRecomp to target Generations than it was to retool them to target Sonic 06 (which is what MarathonRecomp accomplished)
+
 
 (Original UnleashedRecomp readme continues below)
 
