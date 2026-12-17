@@ -17,6 +17,8 @@ Why target Generations if two ports for PC already exist?
 ### No AI Stance
 I have not used and will not use generative AI technology for the development of this project in any capacity whatsoever. As per the [Contributing Guide](CONTRIBUTING.md), any pull request developed using such technology will be blanket banned.
 
+Due to it being a haven for AI slop, this project will also never support RecompLauncher or any similar service. Don't bother creating an issue or PR, it will be rejected
+
 ## Table of Contents
 
 - [Minimum System Requirements](#minimum-system-requirements)
