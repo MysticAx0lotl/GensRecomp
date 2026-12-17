@@ -1,7 +1,7 @@
 **I make no guarantees as to whether anything functional will ever come out of this project. This is an experiment primarily to teach myself more about systems-level programming** 
 
 Why target Generations if two ports for PC already exist?
-- The 2011 version is no longer easily purchased; you either need to track down a key from a reseller (which the only trustworthy one I know of is Amazon of all places), or buy a bundle that includes a bunch of lower-quality Sonic games that is way too high a price for someone who just wants to play Gens
+- The 2011 version is no longer easily purchased; you either need to track down a key from a reseller (which the only trustworthy one I know of is Amazon of all places), or buy a bundle that includes a bunch of lower-quality Sonic games that is way too high a price for someone who just wants to play Gens. Meanwhile the Xbox 360 version can still be purchased via an Xbox One/Xbox Series (or a used physical copy), and then legally downloaded onto and dumped from an Xbox 360 console
 - The 2011 version has iffy compatibility with Linux; its launcher flat out does not work on some distros
 - The 2011 version has no true ultrawide support, and iffy support for any framerates above 60fps
 - The 2024 version currently still has Denuvo which impedes performance and has [more than a few issues with Linux](https://www.protondb.com/app/2513280)
