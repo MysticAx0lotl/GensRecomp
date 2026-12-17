@@ -1,20 +1,11 @@
-<p align="center">
-    <img src="https://raw.githubusercontent.com/hedge-dev/UnleashedRecompResources/refs/heads/main/images/logo/Logo.png" width="512"/>
-</p>
+**I make no guarantees as to whether anything functional will ever come out of this project. This is an experiment primarily to teach myself more about systems-level programming** 
 
----
-
-Unleashed Recompiled is an unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation. The port offers Windows and Linux support with numerous built-in enhancements such as high resolutions, ultrawide support, high frame rates, improved performance and modding.
-
-**This project does not include any game assets. You must provide the files from your own legally acquired copy of the game to install or build Unleashed Recompiled.**
-
-[Check out the latest release here](https://github.com/hedge-dev/UnleashedRecomp/releases/latest).
+(Original UnleashedRecomp readme continues below)
 
 [XenonRecomp](https://github.com/hedge-dev/XenonRecomp) and [XenosRecomp](https://github.com/hedge-dev/XenosRecomp) are the main recompilers used for converting the game's original PowerPC code and Xenos shaders into compatible C++ and HLSL code respectively. The development of these recompilers was directly inspired by [N64: Recompiled](https://github.com/N64Recomp/N64Recomp), which was used to create [Zelda 64: Recompiled](https://github.com/Zelda64Recomp/Zelda64Recomp).
 
 ### No AI Stance
-
-The Unleashed Recompiled team has not used and will not use generative AI technology for the development of this project in any capacity whatsoever. As per the [Contributing Guide](CONTRIBUTING.md), any pull request developed using such technology will be blanket banned.
+I have not used and will not use generative AI technology for the development of this project in any capacity whatsoever. As per the [Contributing Guide](CONTRIBUTING.md), any pull request developed using such technology will be blanket banned.
 
 ## Table of Contents
 
