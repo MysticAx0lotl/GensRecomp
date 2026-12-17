@@ -1,5 +1,15 @@
 **I make no guarantees as to whether anything functional will ever come out of this project. This is an experiment primarily to teach myself more about systems-level programming** 
 
+Why target Generations if two ports for PC already exist?
+- The 2011 version is no longer easily purchased; you either need to track down a key from a reseller (which the only trustworthy one I know of is Amazon of all places), or buy a bundle that includes a bunch of lower-quality Sonic games that is way too high a price for someone who just wants to play Gens
+- The 2011 version has iffy compatibility with Linux; its launcher flat out does not work on some distros
+- The 2011 version has no true ultrawide support, and iffy support for any framerates above 60fps
+- The 2024 version currently still has Denuvo which impedes performance and has [more than a few issues with Linux](https://www.protondb.com/app/2513280)
+- The 2024 version made controversial edits to the game's story
+- The 2024 version currently has no real mod manager (HMM allegedly has been trying to implement a compatibility layer for 2011 mods, which for the record, is a commendable effort)
+- Neither version supports MacOS without an emulator or translation layer
+- Neither version supports ARM devices natively
+
 (Original UnleashedRecomp readme continues below)
 
 [XenonRecomp](https://github.com/hedge-dev/XenonRecomp) and [XenosRecomp](https://github.com/hedge-dev/XenosRecomp) are the main recompilers used for converting the game's original PowerPC code and Xenos shaders into compatible C++ and HLSL code respectively. The development of these recompilers was directly inspired by [N64: Recompiled](https://github.com/N64Recomp/N64Recomp), which was used to create [Zelda 64: Recompiled](https://github.com/Zelda64Recomp/Zelda64Recomp).
